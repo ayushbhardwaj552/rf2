@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<MetaGeometryFile version="20200202" creator="MatrixCalc">
+  <Components>
+    <Shape name="Components\component1:solid1" id="1" visible="1" material="FR-4 (loss free)" line_material="">
+      <MeshGroup0D list=""/>
+      <MeshGroup1D list=""/>
+      <MeshGroup2D>
+        <Pos list="1 2 3 4 5 6"/>
+        <Neg list=""/>
+        <DS list=""/>
+      </MeshGroup2D>
+      <MeshGroup3D list=""/>
+    </Shape>
+  </Components>
+  <Materials>
+    <Material name="air_0" priority="2">
+      <Drawstyle color="0.600000024 0.600000024 0.600000024" transparency="0" linestrength="1"/>
+    </Material>
+    <Material name="FR-4 (loss free)" priority="3">
+      <Drawstyle color="0.75 0.949999988 0.850000024" transparency="0" linestrength="1"/>
+    </Material>
+    <Material name="$NFSMaterial$" priority="1">
+      <Drawstyle color="0 1 1" transparency="0" linestrength="1"/>
+    </Material>
+  </Materials>
+  <Groups/>
+  <SimulationDomain min="-100.033096 -72.728096 -45.4230995" max="100.033096 72.728096 145.423096"/>
+  <MeshType type="HEX"/>
+  <HexMesh>
+    <Dimensions nx="19" ny="14" nz="16"/>
+    <MeshPlanesX values="-100.0330996969697 -86.452462229745123 -75.838308153163396 -65.224154076581698 -54.609999999999999 -44.061088641243551 -33.512177282487102 -22.963265923730674 -11.590848416392914 -1.6148590760410483e-14 11.590848416392877 22.963265923730656 33.512177282487123 44.061088641243515 54.609999999999999 65.224154076581726 75.838308153163453 86.452462229745137 100.0330996969697"/>
+    <MeshPlanesY values="-72.728099696969707 -59.147462229745123 -48.533308153163411 -37.919154076581698 -27.305 -16.383000000000006 -5.4610000000000118 5.460999999999979 16.382999999999971 27.305 37.919154076581727 48.533308153163425 59.147462229745138 72.728099696969707"/>
+    <MeshPlanesZ values="-45.4230996969697 -30.275540040979561 -15.127980384989428 0 11.111111111111109 22.222222222222218 33.333333333333321 44.444444444444436 55.5555555555555 66.666666666666572 77.777777777777715 88.888888888888872 100 115.12798038498943 130.27554004097956 145.4230996969697"/>
+    <SnappingPlanesX values="0 4 14 18"/>
+    <SnappingPlanesY values="0 4 9 13"/>
+    <SnappingPlanesZ values="0 3 12 15"/>
+  </HexMesh>
+  <UnitCell/>
+  <GeometryFile filename="3d.slm" type="slim" scale_factor_to_meter="0.001" subdomain_id=""/>
+</MetaGeometryFile>

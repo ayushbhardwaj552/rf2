@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<CSTAuxiliaryGeometry version="20170928" creator="modeler">
+  <Objects>
+    <Object name="Ports\port1" id="1">
+      <LineSet points="-54.6100006 -27.3050003 250 54.6100006 -27.3050003 250 54.6100006 27.3050003 250 -54.6100006 27.3050003 250 -54.6100006 -27.3050003 250" stripped="1" material="$PortMaterial$" text="1" short="1"/>
+    </Object>
+    <Object name="Ports\port2" id="2">
+      <LineSet points="-54.6100006 -27.3050003 0 54.6100006 -27.3050003 0 54.6100006 27.3050003 0 -54.6100006 27.3050003 0 -54.6100006 -27.3050003 0" stripped="1" material="$PortMaterial$" text="2" short="2"/>
+    </Object>
+    <Object name="Ports\port3" id="3">
+      <LineSet points="-54.6100006 81.9150009 152.304993 54.6100006 81.9150009 152.304993 54.6100006 81.9150009 97.6949997 -54.6100006 81.9150009 97.6949997 -54.6100006 81.9150009 152.304993" stripped="1" material="$PortMaterial$" text="3" short="3"/>
+    </Object>
+    <Object name="Ports\port4" id="4">
+      <LineSet points="163.830002 -27.3050003 70.3899994 163.830002 27.3050003 70.3899994 163.830002 27.3050003 179.610001 163.830002 -27.3050003 179.610001 163.830002 -27.3050003 70.3899994" stripped="1" material="$PortMaterial$" text="4" short="4"/>
+    </Object>
+  </Objects>
+  <Materials/>
+  <Groups/>
+</CSTAuxiliaryGeometry>

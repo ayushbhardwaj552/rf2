@@ -1,0 +1,13 @@
+{
+   "Author": "Ayush",
+   "Comment": "",
+   "Last Problem Type": "High Frequency",
+   "Last Solver Type": "HF Frequency Domain",
+   "Last Solver Type Abb": "f",
+   "Mesh Cells": "16,118",
+   "Mesh Type": "Tetrahedral",
+   "Modeler Unique ID": "5:hornantenna''.cst?d422ccf6fa34a64f29afe2bc7bf93e46?9472:numberofparameters=5:port=1>mode=1>zre=0>zim=0:::b1?a1?l?b?a",
+   "ProjectVersion": "'# MWS Version: Version 2025.1 - Oct 28 2024 - ACIS 34.0.1 -",
+   "Results": "Frequency Domain: S-Parameter",
+   "Version": "3"
+}

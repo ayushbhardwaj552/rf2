@@ -1,0 +1,34 @@
+{
+   "execution": {
+      "classname": "SMAPowerByEmagHPCFrame",
+      "libname": "SMAPowerByEmagUI"
+   },
+   "inputVariables": [
+      {
+         "name": "board_size",
+         "type": "float",
+         "value": 30.0
+      },
+      {
+         "name": "E_r",
+         "type": "float",
+         "value": 4.4
+      },
+      {
+         "name": "sub_t",
+         "type": "float",
+         "value": 0.7
+      },
+      {
+         "name": "w_50",
+         "type": "float",
+         "value": 1.96
+      },
+      {
+         "name": "PEC_t",
+         "type": "float",
+         "value": 0.01
+      }
+   ],
+   "outputVariables": []
+}

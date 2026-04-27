@@ -1,0 +1,30 @@
+{
+    "parameters": [
+        {
+            "expr": "30",
+            "name": "board_size",
+            "value": "30"
+        },
+        {
+            "expr": "4.4",
+            "name": "E_r",
+            "value": "4.4"
+        },
+        {
+            "expr": "0.7",
+            "name": "sub_t",
+            "value": "0.7"
+        },
+        {
+            "expr": "1.96",
+            "name": "w_50",
+            "value": "1.96"
+        },
+        {
+            "expr": "0.01",
+            "name": "PEC_t",
+            "value": "0.01"
+        }
+    ],
+    "version": 1
+}

@@ -1,0 +1,8 @@
+Solver_HF_TD_AMD64 @ DESKTOP-SN3FAF6:  =======================================================================================================
+                                       1000.00 ms |  --> 2nd | SV-crop-all | Outside MCalcResultIdentification (Solver) | 45.40 MB | 0.0000 MB
+                                       1003.00 ms | --> peak | SV-crop-all | Outside MCalcResultIdentification (Solver) | 45.40 MB | 0.0041 MB
+                                       =======================================================================================================
+Solver_HF_TD_AMD64 @ DESKTOP-SN3FAF6:  ======================================================================================================
+                                       784.00 ms |  --> 2nd | SV-crop-all | Outside MCalcResultIdentification (Solver) | 45.72 MB | 0.0000 MB
+                                       790.00 ms | --> peak | SV-crop-all | Outside MCalcResultIdentification (Solver) | 45.73 MB | 0.0041 MB
+                                       ======================================================================================================

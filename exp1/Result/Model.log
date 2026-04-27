@@ -1,0 +1,543 @@
+2026-04-26 21:22:38   Build version: 2025.1 Release from 2024-10-28 (change 1339251)
+
+2026-04-26 21:22:38   Starting adaptive port meshing.
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:22:38   Mode calculation for port 1:
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:22:39   According to the selected features the <Time Domain Solver (HEX)> will be
+                      started.
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:22:39   
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:22:39   
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:22:44   Using Generalized port mode solver.
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:22:45     ------------------------------- F-Calc 1.65 --------------------------------
+                        Port   Mode   Type        Z-Wave        Z-Wave-Sigma  Z-Line        F-Cutoff
+                        1      1      TE          198           2.43e-006     ---           0.6617
+                        ----------------------------------------------------------------------------
+
+2026-04-26 21:22:48   Pass 1 successfully completed. 
+2026-04-26 21:22:48   Mode calculation for port 2:
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:22:48   According to the selected features the <Time Domain Solver (HEX)> will be
+                      started.
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:22:48   
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:22:48   
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:22:54   Using Generalized port mode solver.
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:22:55     ------------------------------- F-Calc 1.65 --------------------------------
+                        Port   Mode   Type        Z-Wave        Z-Wave-Sigma  Z-Line        F-Cutoff
+                        2      1      TE          198           2.43e-006     ---           0.6617
+                        ----------------------------------------------------------------------------
+
+2026-04-26 21:22:55   Pass 1 successfully completed. 
+2026-04-26 21:22:55   Adaptive port meshing finished. 
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:22:56   According to the selected features the <Time Domain Solver (HEX)> will be
+                      started.
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:22:56   
+                      Solver started at: 2026-04-26 21:22:56 +0530
+
+                        Module:  Time Domain: S-Parameter (Win 64)
+                        Version: 2025.1 Release from 2024-10-28 (change 1339251)
+
+2026-04-26 21:22:56   
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:22:56   
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:22:56   ======================================================================
+                       Solver cycle: 1
+                      ======================================================================
+
+                      Stimulation at port 1 (mode 1) 
+
+
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:22:56   Units settings: 
+
+                        Dimensions: mm
+                        Frequency:  GHz
+                        Time:       ns
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:22:56   The dispersive material update [Automatic] will be performed using the "Standard" update schema
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:23:55   Mesh statistics:
+
+                         Hexahedral mesh type: Perfect Boundary Approximation (PBA)
+                            Version: default
+
+                         Parallelization type: domain decomposition
+                            Number of parallel working threads: 2
+                            Number of calculation domains used: 4
+
+                         Used point accuracy enhancement value: 75.00%.
+                         Acceleration mode: CPU
+                         PBA fill limit: 99.00% (inverse)
+                         PBA fill limit: 98.81% (inverse)
+
+2026-04-26 21:23:57   Using Generalized port mode solver.
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:23:58   Boundary conditions: 
+
+                        YZsymmetry: none
+                        XZsymmetry: none
+                        XYsymmetry: none
+
+                        Xmin: expanded open, 4 Layer, depth 23.7787 mm
+                        Xmax: expanded open, 4 Layer, depth 23.7787 mm
+
+                        Ymin: expanded open, 4 Layer, depth 23.7787 mm
+                        Ymax: expanded open, 4 Layer, depth 23.7787 mm
+
+                        Zmin: expanded open, 4 Layer, depth 24.8395 mm
+                        Zmax: expanded open, 4 Layer, depth 24.8395 mm
+
+                        PML-Type: Convolution PML
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:23:58   Frequency settings: 
+
+                        Fmin:         0.3
+                        Fmax:         3
+                        Nfsteps(lin): 1001
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:23:58   Field update statistics:
+
+                        Number of components in total: 	621723
+                        Number of TST and special elements:	98
+
+                      Subcycling state:      			Automatically deactivated
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:23:58   Waveguide boundaries:
+
+2026-04-26 21:23:58   Port: 1
+
+2026-04-26 21:23:59   *** Error ***
+
+2026-04-26 21:23:59   Error during construction of pre-conditioner. Not enough memory.
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:23:59   *** Error ***
+
+2026-04-26 21:23:59   Error during construction of pre-conditioner. Not enough memory.
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:23:59   *** Warning ***
+
+2026-04-26 21:23:59   Mode calculation failed for port 1, retrying with broadband calculation.
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:23:59   *** Error ***
+
+2026-04-26 21:23:59   Error during construction of pre-conditioner. Not enough memory.
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:23:59   *** Error ***
+
+2026-04-26 21:23:59   Port mode broadband calculation failed for port 1.
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:23:59   
+                      --------------------------------------------------------------------------------
+2026-04-26 21:23:59   *** Warning ***
+
+2026-04-26 21:23:59   Solver run aborted.
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:23:59   Frequency domain results normalized to default signal.
+
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:23:59   
+                        ----------------------------------------------------------------------------
+                                            Peak memory used (kB)         Free physical memory (kB) 
+                                                                          At begin     Minimum      
+                        ----------------------------------------------------------------------------
+                        CAD preparation     13776                         1003300      1003300      
+                        Matrices calc.      151367                        1006835      689453       
+                        Solver run total    57180                         1035376      714200       
+                        ----------------------------------------------------------------------------
+
+                      --------------------------------------------------------------------------------
+                      Solver Statistics:
+
+                        Hardware:
+                           Computer name:                 	DESKTOP-SN3FAF6 
+
+                           Number of CPU threads:               2
+                           Hardware info:                  	Hardware Accelerator Device not activated
+
+                        Number of mesh cells:             	100320
+                        Excitation duration:              	2.63299907e+000 ns 
+                        Calculation time for excitation:  	0 	s
+                        Number of calculated pulse widths:	0 
+                        Steady state accuracy limit:      	-40	dB 
+                        Simulated number of time steps:   	0 
+                        Maximum number of time steps:     	18631 
+                        Time step width:
+                           without subcycles:             	2.826379523e-003 ns
+                           used:                          	2.826379523e-003 ns
+
+                        CAD preparation time:             	1      	s
+                        Matrix calculation time:          	-1 	s
+                        Solver setup time:                	4 	s
+                        Solver loop time:                 	0 	s
+                        Solver post-processing time:      	0 	s
+                                                          	------------
+                        Total solver time:                	4 	s
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:24:00   
+                        Adaptive port meshing time:          	19     	s
+                        Total solver time (all cycles):      	4      	s
+                        Solver initialization and clean-up:  	59     	s
+                                                             	------------
+                        Total simulation time:               	82     	s  ( = 0 h, 1 m, 22 s )
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:24:00   Solver finished at: 2026-04-26 21:24:00 +0530
+
+
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:24:09   Defined reference frequency for open boundary condition (1.65 GHz) is larger
+                      than the lowest relevant system frequency (monitor at 0.4 GHz).
+                      Please check the Settings for PML Boundary (Simulation > Settings > Boundary
+                      Conditions > Open Boundary) to ensure accurate monitor results for the lowest
+                      frequency of interest. More...
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:24:09   *** Warning ***
+
+                      The monitor surface-current (f=2.7) is not supported and will be ignored.
+                      Please define an 'H-Field and Surface current monitor' instead.
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:24:09   *** Warning ***
+
+                      The monitor surface-current (f=0.655) is not supported and will be ignored.
+                      Please define an 'H-Field and Surface current monitor' instead.
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:24:09   *** Warning ***
+
+                      The monitor surface-current (f=0.5) is not supported and will be ignored.
+                      Please define an 'H-Field and Surface current monitor' instead.
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:24:09   Line impedance adaptation results found. Adaptive port meshing skipped.
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:24:10   According to the selected features the <Time Domain Solver (HEX)> will be
+                      started.
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:24:10   
+                      Solver started at: 2026-04-26 21:24:10 +0530
+
+                        Module:  Time Domain: S-Parameter (Win 64)
+                        Version: 2025.1 Release from 2024-10-28 (change 1339251)
+
+2026-04-26 21:24:10   
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:24:10   
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:24:10   ======================================================================
+                       Solver cycle: 1
+                      ======================================================================
+
+                      Stimulation at port 1 (mode 1) 
+
+
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:24:10   Units settings: 
+
+                        Dimensions: mm
+                        Frequency:  GHz
+                        Time:       ns
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:24:10   The dispersive material update [Automatic] will be performed using the "Standard" update schema
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:27:12   Mesh statistics:
+
+                         Hexahedral mesh type: Perfect Boundary Approximation (PBA)
+                            Version: default
+
+                         Parallelization type: domain decomposition
+                            Number of parallel working threads: 2
+                            Number of calculation domains used: 4
+
+                         Used point accuracy enhancement value: 75.00%.
+                         Acceleration mode: CPU
+                         PBA fill limit: 99.00% (inverse)
+                         PBA fill limit: 98.81% (inverse)
+
+2026-04-26 21:26:59      *** Warning ***  current system memory usage reached 95% (7 GB)
+
+2026-04-26 21:25:04      *** Warning ***  current system memory usage reached 95% (7 GB)
+
+
+2026-04-26 21:27:13   Using Generalized port mode solver.
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:27:14   Boundary conditions: 
+
+                        YZsymmetry: none
+                        XZsymmetry: none
+                        XYsymmetry: none
+
+                        Xmin: expanded open, 4 Layer, depth 23.7787 mm
+                        Xmax: expanded open, 4 Layer, depth 23.7787 mm
+
+                        Ymin: expanded open, 4 Layer, depth 23.7787 mm
+                        Ymax: expanded open, 4 Layer, depth 23.7787 mm
+
+                        Zmin: expanded open, 4 Layer, depth 24.8395 mm
+                        Zmax: expanded open, 4 Layer, depth 24.8395 mm
+
+                        PML-Type: Convolution PML
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:27:14   Frequency settings: 
+
+                        Fmin:         0.3
+                        Fmax:         3
+                        Nfsteps(lin): 1001
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:27:14   Field update statistics:
+
+                        Number of components in total: 	621723
+                        Number of TST and special elements:	98
+
+                      Subcycling state:      			Automatically deactivated
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:27:14   Waveguide boundaries:
+
+2026-04-26 21:27:14   Port: 1
+
+2026-04-26 21:27:15     ------------------------------- F-Calc 1.65 --------------------------------
+                        Port   Mode   Type        Z-Wave        Z-Wave-Sigma  Z-Line        F-Cutoff
+                        1      1      TE          198           2.43e-006     ---           0.6617
+                        ----------------------------------------------------------------------------
+
+2026-04-26 21:27:15   Port: 2
+
+2026-04-26 21:27:15     ------------------------------- F-Calc 1.65 --------------------------------
+                        Port   Mode   Type        Z-Wave        Z-Wave-Sigma  Z-Line        F-Cutoff
+                        2      1      TE          198           2.44e-006     ---           0.6617
+                        ----------------------------------------------------------------------------
+
+2026-04-26 21:27:15   *** Warning ***
+
+2026-04-26 21:27:15   The following port mode is at least partially excited below its cutoff frequency: 1(1). 
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:27:43   
+                      --------------------------------------------------------------------------------
+2026-04-26 21:27:43   *** Warning ***
+
+2026-04-26 21:27:43   Maximum number of pulse widths simulated, solver stopped.
+                      Please note that the steady state criterion [energy or port signal] could not have been satisfied. More...
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:27:43   Frequency domain results normalized to default signal.
+
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:27:43   
+                        ----------------------------------------------------------------------------
+                                            Peak memory used (kB)         Free physical memory (kB) 
+                                                                          At begin     Minimum      
+                        ----------------------------------------------------------------------------
+                        Matrices calc.      194335                        1013671      431640       
+                        Solver run total    109824                        839340       346636       
+                        ----------------------------------------------------------------------------
+
+                      --------------------------------------------------------------------------------
+                      Solver Statistics:
+
+                        Hardware:
+                           Computer name:                 	DESKTOP-SN3FAF6 
+
+                           Number of CPU threads:               2
+                           Hardware info:                  	Hardware Accelerator Device not activated
+
+                        Number of mesh cells:             	100320
+                        Excitation duration:              	2.63299907e+000 ns 
+                        Calculation time for excitation:  	0 	s
+                        Number of calculated pulse widths:	19.9994 
+                        Steady state accuracy limit:      	-40	dB 
+                        Simulated number of time steps:   	18631 
+                        Maximum number of time steps:     	18631 
+                        Time step width:
+                           without subcycles:             	2.826379523e-003 ns
+                           used:                          	2.826379523e-003 ns
+
+                        Matrix calculation time:          	181 	s
+                        Solver setup time:                	5 	s
+                        Solver loop time:                 	23 	s
+                        Solver post-processing time:      	2 	s
+                                                          	------------
+                        Total solver time:                	211 	s  ( = 0 h, 3 m, 31 s )
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:27:44   ======================================================================
+                       Solver cycle: 2
+                      ======================================================================
+
+                      Stimulation at port 2 (mode 1) 
+
+
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:27:44   *** Warning ***
+
+2026-04-26 21:27:44   2026-04-26 21:27:44   current system memory usage reached 85% (7 GB)
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:27:44   Units settings: 
+
+                        Dimensions: mm
+                        Frequency:  GHz
+                        Time:       ns
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:27:44   The dispersive material update will be performed using the "Standard" update schema
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:27:47   Boundary conditions: 
+
+                        YZsymmetry: none
+                        XZsymmetry: none
+                        XYsymmetry: none
+
+                        Xmin: expanded open, 4 Layer, depth 23.7787 mm
+                        Xmax: expanded open, 4 Layer, depth 23.7787 mm
+
+                        Ymin: expanded open, 4 Layer, depth 23.7787 mm
+                        Ymax: expanded open, 4 Layer, depth 23.7787 mm
+
+                        Zmin: expanded open, 4 Layer, depth 24.8395 mm
+                        Zmax: expanded open, 4 Layer, depth 24.8395 mm
+
+                        PML-Type: Convolution PML
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:27:47   Frequency settings: 
+
+                        Fmin:         0.3
+                        Fmax:         3
+                        Nfsteps(lin): 1001
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:27:47   Field update statistics:
+
+                        Number of components in total: 	621723
+                        Number of TST and special elements:	98
+
+                      Subcycling state:      			Automatically deactivated
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:27:48   *** Warning ***
+
+2026-04-26 21:27:48   The following port mode is at least partially excited below its cutoff frequency: 2(1). 
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:28:14   
+                      --------------------------------------------------------------------------------
+2026-04-26 21:28:14   *** Warning ***
+
+2026-04-26 21:28:14   Maximum number of pulse widths simulated, solver stopped.
+                      Please note that the steady state criterion [energy or port signal] could not have been satisfied. More...
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:28:14   Frequency domain results normalized to default signal.
+
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:28:14   
+                        ----------------------------------------------------------------------------
+                                            Peak memory used (kB)         Free physical memory (kB) 
+                                                                          At begin     Minimum      
+                        ----------------------------------------------------------------------------
+                        Matrices calc.      194335                        1013671      431640       
+                        Solver run total    109824                        1344380      1344380      
+                        ----------------------------------------------------------------------------
+
+                      --------------------------------------------------------------------------------
+                      Solver Statistics:
+
+                        Hardware:
+                           Computer name:                 	DESKTOP-SN3FAF6 
+
+                           Number of CPU threads:               2
+                           Hardware info:                  	Hardware Accelerator Device not activated
+
+                        Number of mesh cells:             	100320
+                        Excitation duration:              	2.63299907e+000 ns 
+                        Calculation time for excitation:  	0 	s
+                        Number of calculated pulse widths:	19.9994 
+                        Steady state accuracy limit:      	-40	dB 
+                        Simulated number of time steps:   	18631 
+                        Maximum number of time steps:     	18631 
+                        Time step width:
+                           without subcycles:             	2.826379523e-003 ns
+                           used:                          	2.826379523e-003 ns
+
+                        Reloading matrices:               	0 	s
+                        Solver setup time:                	7 	s
+                        Solver loop time:                 	20 	s
+                        Solver post-processing time:      	2 	s
+                                                          	------------
+                        Total solver time:                	29 	s
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:28:15   
+                        Total solver time (all cycles):      	240    	s  ( = 0 h, 4 m, 0 s )
+                        Solver initialization and clean-up:  	5      	s
+                                                             	------------
+                        Total simulation time:               	245    	s  ( = 0 h, 4 m, 5 s )
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:28:16   Solver finished at: 2026-04-26 21:28:16 +0530
+
+
+
+                      ------------------------------------------------------------------------------
+2026-04-26 21:28:20   Creating parametric 1D results for Run ID 1
+
+                      ------------------------------------------------------------------------------

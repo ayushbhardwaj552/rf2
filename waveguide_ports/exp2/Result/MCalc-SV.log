@@ -1,0 +1,6 @@
+ParaControl_AMD64-1xN @ DESKTOP-SN3FAF6:  ==============================================================================================
+                                          5951.00 ms |          | SV-crop-all | Outside MCalcResultIdentification | 21.02 MB | 0.0000 MB
+                                          5957.00 ms |  --> 3rd | SV-crop-all |                        All meshes | 21.13 MB | 0.1065 MB
+                                          5985.00 ms | --> peak | SV-crop-all |                        All meshes | 21.14 MB | 0.0082 MB
+                                          5985.00 ms |  --> 2nd | SV-crop-all | Outside MCalcResultIdentification | 21.14 MB | 0.0000 MB
+                                          ==============================================================================================

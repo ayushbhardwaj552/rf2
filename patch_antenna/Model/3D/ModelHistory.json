@@ -1,0 +1,513 @@
+{
+    "general": {
+        "version": "2025.1",
+        "date": "2024-10-28",
+        "acis": "34.0.1",
+        "buildnumber": "20241028",
+        "project_type": "MWS",
+        "length": "mm",
+        "frequency": {
+            "unit": "GHz",
+            "minimum": "2",
+            "maximum": "2.7999999999999998",
+            "minimum_expr": "2",
+            "maximum_expr": "2.8"
+        },
+        "time": "ns",
+        "created": "2025.1|34.0.1|20241028"
+    },
+    "history": [
+        {
+            "caption": "use template: Antenna - Waveguide_25.cfg",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "'set the units",
+                "With Units",
+                "    .SetUnit \"Length\", \"mm\"",
+                "    .SetUnit \"Frequency\", \"GHz\"",
+                "    .SetUnit \"Voltage\", \"V\"",
+                "    .SetUnit \"Resistance\", \"Ohm\"",
+                "    .SetUnit \"Inductance\", \"nH\"",
+                "    .SetUnit \"Temperature\",  \"degC\"",
+                "    .SetUnit \"Time\", \"ns\"",
+                "    .SetUnit \"Current\", \"A\"",
+                "    .SetUnit \"Conductance\", \"S\"",
+                "    .SetUnit \"Capacitance\", \"pF\"",
+                "End With",
+                "",
+                "ThermalSolver.AmbientTemperature \"0\"",
+                "",
+                "'----------------------------------------------------------------------------",
+                "",
+                "Plot.DrawBox True",
+                "",
+                "With Background",
+                "     .Type \"Normal\"",
+                "     .Epsilon \"1.0\"",
+                "     .Mu \"1.0\"",
+                "     .XminSpace \"0.0\"",
+                "     .XmaxSpace \"0.0\"",
+                "     .YminSpace \"0.0\"",
+                "     .YmaxSpace \"0.0\"",
+                "     .ZminSpace \"0.0\"",
+                "     .ZmaxSpace \"0.0\"",
+                "End With",
+                "",
+                "With Boundary",
+                "     .Xmin \"expanded open\"",
+                "     .Xmax \"expanded open\"",
+                "     .Ymin \"expanded open\"",
+                "     .Ymax \"expanded open\"",
+                "     .Zmin \"expanded open\"",
+                "     .Zmax \"expanded open\"",
+                "     .Xsymmetry \"none\"",
+                "     .Ysymmetry \"none\"",
+                "     .Zsymmetry \"none\"",
+                "End With",
+                "",
+                "' switch on FD-TET setting for accurate farfields",
+                "",
+                "FDSolver.ExtrudeOpenBC \"True\"",
+                "",
+                "Mesh.FPBAAvoidNonRegUnite \"True\"",
+                "Mesh.ConsiderSpaceForLowerMeshLimit \"False\"",
+                "Mesh.MinimumStepNumber \"5\"",
+                "",
+                "With MeshSettings",
+                "     .SetMeshType \"Hex\"",
+                "     .Set \"RatioLimitGeometry\", \"20\"",
+                "End With",
+                "",
+                "With MeshSettings",
+                "     .SetMeshType \"HexTLM\"",
+                "     .Set \"RatioLimitGeometry\", \"20\"",
+                "End With",
+                "",
+                "PostProcess1D.ActivateOperation \"vswr\", \"true\"",
+                "PostProcess1D.ActivateOperation \"yz-matrices\", \"true\"",
+                "",
+                "With FarfieldPlot",
+                "\t.ClearCuts ' lateral=phi, polar=theta",
+                "\t.AddCut \"lateral\", \"0\", \"1\"",
+                "\t.AddCut \"lateral\", \"90\", \"1\"",
+                "\t.AddCut \"polar\", \"90\", \"1\"",
+                "End With",
+                "",
+                "'----------------------------------------------------------------------------",
+                "",
+                "With MeshSettings",
+                "     .SetMeshType \"Hex\"",
+                "     .Set \"Version\", 1%",
+                "End With",
+                "",
+                "With Mesh",
+                "     .MeshType \"PBA\"",
+                "End With",
+                "",
+                "'set the solver type",
+                "ChangeSolverType(\"HF Time Domain\")",
+                "",
+                "'----------------------------------------------------------------------------"
+            ]
+        },
+        {
+            "caption": "define material: FR-4 (loss free)",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "With Material",
+                "     .Reset",
+                "     .Name \"FR-4 (loss free)\"",
+                "     .Folder \"\"",
+                "     .FrqType \"all\"",
+                "     .Type \"Normal\"",
+                "     .SetMaterialUnit \"GHz\", \"mm\"",
+                "     .Epsilon \"4.3\"",
+                "     .Mu \"1.0\"",
+                "     .Kappa \"0.0\"",
+                "     .TanD \"0.0\"",
+                "     .TanDFreq \"0.0\"",
+                "     .TanDGiven \"False\"",
+                "     .TanDModel \"ConstTanD\"",
+                "     .KappaM \"0.0\"",
+                "     .TanDM \"0.0\"",
+                "     .TanDMFreq \"0.0\"",
+                "     .TanDMGiven \"False\"",
+                "     .TanDMModel \"ConstKappa\"",
+                "     .DispModelEps \"None\"",
+                "     .DispModelMu \"None\"",
+                "     .DispersiveFittingSchemeEps \"General 1st\"",
+                "     .DispersiveFittingSchemeMu \"General 1st\"",
+                "     .UseGeneralDispersionEps \"False\"",
+                "     .UseGeneralDispersionMu \"False\"",
+                "     .Rho \"0.0\"",
+                "     .ThermalType \"Normal\"",
+                "     .ThermalConductivity \"0.3\"",
+                "     .SetActiveMaterial \"all\"",
+                "     .Colour \"0.75\", \"0.95\", \"0.85\"",
+                "     .Wireframe \"False\"",
+                "     .Transparency \"0\"",
+                "     .Create",
+                "End With"
+            ]
+        },
+        {
+            "caption": "new component: component1",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "Component.New \"component1\""
+            ]
+        },
+        {
+            "caption": "define brick: component1:substrate",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "With Brick",
+                "     .Reset ",
+                "     .Name \"substrate\" ",
+                "     .Component \"component1\" ",
+                "     .Material \"FR-4 (loss free)\" ",
+                "     .Xrange \"-sl/2\", \"sl/2\" ",
+                "     .Yrange \"-sw/2\", \"sw/2\" ",
+                "     .Zrange \"-sh\", \"0\" ",
+                "     .Create",
+                "End With"
+            ]
+        },
+        {
+            "caption": "pick face",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "Pick.PickFaceFromId \"component1:substrate\", \"2\""
+            ]
+        },
+        {
+            "caption": "align wcs with face",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "WCS.AlignWCSWithSelected \"Face\""
+            ]
+        },
+        {
+            "caption": "define material: Copper (annealed)",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "With Material",
+                "     .Reset",
+                "     .Name \"Copper (annealed)\"",
+                "     .Folder \"\"",
+                "     .FrqType \"static\"",
+                "     .Type \"Normal\"",
+                "     .SetMaterialUnit \"Hz\", \"mm\"",
+                "     .Epsilon \"1\"",
+                "     .Mu \"1.0\"",
+                "     .Kappa \"5.8e+007\"",
+                "     .TanD \"0.0\"",
+                "     .TanDFreq \"0.0\"",
+                "     .TanDGiven \"False\"",
+                "     .TanDModel \"ConstTanD\"",
+                "     .KappaM \"0\"",
+                "     .TanDM \"0.0\"",
+                "     .TanDMFreq \"0.0\"",
+                "     .TanDMGiven \"False\"",
+                "     .TanDMModel \"ConstTanD\"",
+                "     .DispModelEps \"None\"",
+                "     .DispModelMu \"None\"",
+                "     .DispersiveFittingSchemeEps \"Nth Order\"",
+                "     .DispersiveFittingSchemeMu \"Nth Order\"",
+                "     .UseGeneralDispersionEps \"False\"",
+                "     .UseGeneralDispersionMu \"False\"",
+                "     .FrqType \"all\"",
+                "     .Type \"Lossy metal\"",
+                "     .SetMaterialUnit \"GHz\", \"mm\"",
+                "     .Mu \"1.0\"",
+                "     .Kappa \"5.8e+007\"",
+                "     .Rho \"8930.0\"",
+                "     .ThermalType \"Normal\"",
+                "     .ThermalConductivity \"401.0\"",
+                "     .SpecificHeat \"390\", \"J/K/kg\"",
+                "     .MetabolicRate \"0\"",
+                "     .BloodFlow \"0\"",
+                "     .VoxelConvection \"0\"",
+                "     .MechanicsType \"Isotropic\"",
+                "     .YoungsModulus \"120\"",
+                "     .PoissonsRatio \"0.33\"",
+                "     .ThermalExpansionRate \"17\"",
+                "     .Colour \"1\", \"1\", \"0\"",
+                "     .Wireframe \"False\"",
+                "     .Reflection \"False\"",
+                "     .Allowoutline \"True\"",
+                "     .Transparentoutline \"False\"",
+                "     .Transparency \"0\"",
+                "     .Create",
+                "End With"
+            ]
+        },
+        {
+            "caption": "define brick: component1:gn",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "With Brick",
+                "     .Reset ",
+                "     .Name \"gn\" ",
+                "     .Component \"component1\" ",
+                "     .Material \"Copper (annealed)\" ",
+                "     .Xrange \"-sl/2\", \"sl/2\" ",
+                "     .Yrange \"-sw/2\", \"sw/2\" ",
+                "     .Zrange \"-mt\", \"0\" ",
+                "     .Create",
+                "End With"
+            ]
+        },
+        {
+            "caption": "pick face",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "Pick.PickFaceFromId \"component1:substrate\", \"1\""
+            ]
+        },
+        {
+            "caption": "align wcs with face",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "WCS.AlignWCSWithSelected \"Face\""
+            ]
+        },
+        {
+            "caption": "define brick: component1:patch",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "With Brick",
+                "     .Reset ",
+                "     .Name \"patch\" ",
+                "     .Component \"component1\" ",
+                "     .Material \"Copper (annealed)\" ",
+                "     .Xrange \"-pl/2\", \"pl/2\" ",
+                "     .Yrange \"-pw/2\", \"pw/2\" ",
+                "     .Zrange \"0\", \"mt\" ",
+                "     .Create",
+                "End With"
+            ]
+        },
+        {
+            "caption": "move wcs",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "WCS.MoveWCS \"local\", \"pl/2\", \"0.0\", \"0.0\""
+            ]
+        },
+        {
+            "caption": "define brick: component1:solid1",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "With Brick",
+                "     .Reset ",
+                "     .Name \"solid1\" ",
+                "     .Component \"component1\" ",
+                "     .Material \"Copper (annealed)\" ",
+                "     .Xrange \"0\", \"ml\" ",
+                "     .Yrange \"-mw/2\", \"mw/2\" ",
+                "     .Zrange \"0\", \"mt\" ",
+                "     .Create",
+                "End With"
+            ]
+        },
+        {
+            "caption": "define material: Dielectric",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "With Material\r",
+                ".Reset\r",
+                ".Name \"Dielectric\"\r",
+                ".Folder \"\"\r",
+                ".Type \"Normal\"\r",
+                ".Epsilon \"Epsilon_r\"\r",
+                ".Create\r",
+                "End With"
+            ]
+        },
+        {
+            "caption": "new component: Thin Microstrip",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "Component.New \"Thin Microstrip\""
+            ]
+        },
+        {
+            "caption": "move wcs",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "WCS.MoveWCS \"local\", \"0\", \"mw/2\", \"0.0\""
+            ]
+        },
+        {
+            "caption": "define brick: component1:INSET01",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "With Brick",
+                "     .Reset ",
+                "     .Name \"INSET01\" ",
+                "     .Component \"component1\" ",
+                "     .Material \"Vacuum\" ",
+                "     .Xrange \"-INL\", \"0\" ",
+                "     .Yrange \"0\", \"mw\" ",
+                "     .Zrange \"0\", \"mt\" ",
+                "     .Create",
+                "End With"
+            ]
+        },
+        {
+            "caption": "boolean subtract shapes: component1:patch, component1:INSET01",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "Solid.Subtract \"component1:patch\", \"component1:INSET01\""
+            ]
+        },
+        {
+            "caption": "move wcs",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "WCS.MoveWCS \"local\", \"0.0\", \"-mw\", \"0.0\""
+            ]
+        },
+        {
+            "caption": "define brick: component1:solid2",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "With Brick",
+                "     .Reset ",
+                "     .Name \"solid2\" ",
+                "     .Component \"component1\" ",
+                "     .Material \"Vacuum\" ",
+                "     .Xrange \"-INL\", \"0\" ",
+                "     .Yrange \"-mw\", \"0\" ",
+                "     .Zrange \"0\", \"mt\" ",
+                "     .Create",
+                "End With"
+            ]
+        },
+        {
+            "caption": "boolean subtract shapes: component1:patch, component1:solid2",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "Solid.Subtract \"component1:patch\", \"component1:solid2\""
+            ]
+        },
+        {
+            "caption": "pick face",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "Pick.PickFaceFromId \"component1:solid1\", \"6\""
+            ]
+        },
+        {
+            "caption": "define port:1",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "' Port constructed by macro Solver -> Ports -> Calculate port extension coefficient\r",
+                "\r",
+                "\r",
+                "With Port\r",
+                "  .Reset\r",
+                "  .PortNumber \"1\"\r",
+                "  .NumberOfModes \"1\"\r",
+                "  .AdjustPolarization False\r",
+                "  .PolarizationAngle \"0.0\"\r",
+                "  .ReferencePlaneDistance \"0\"\r",
+                "  .TextSize \"50\"\r",
+                "  .Coordinates \"Picks\"\r",
+                "  .Orientation \"Positive\"\r",
+                "  .PortOnBound \"True\"\r",
+                "  .ClipPickedPortToBound \"False\"\r",
+                "  .XrangeAdd \"0\", \"0\"\r",
+                "  .YrangeAdd \"0.7*6.56\", \"0.7*6.56\"\r",
+                "  .ZrangeAdd \"0.7\", \"0.7*6.56\"\r",
+                "  .Shield \"PEC\"\r",
+                "  .SingleEnded \"False\"\r",
+                "  .Create\r",
+                "End With"
+            ]
+        },
+        {
+            "caption": "define frequency range",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "Solver.FrequencyRange \"2\", \"2.8\""
+            ]
+        },
+        {
+            "caption": "define time domain solver parameters",
+            "version": "2025.1|34.0.1|20241028",
+            "hidden": false,
+            "type": "vba",
+            "code": [
+                "Mesh.SetCreator \"High Frequency\" ",
+                "",
+                "With Solver ",
+                "     .Method \"Hexahedral\"",
+                "     .CalculationType \"TD-S\"",
+                "     .StimulationPort \"All\"",
+                "     .StimulationMode \"All\"",
+                "     .SteadyStateLimit \"-40\"",
+                "     .MeshAdaption \"False\"",
+                "     .AutoNormImpedance \"True\"",
+                "     .NormingImpedance \"75\"",
+                "     .CalculateModesOnly \"False\"",
+                "     .SParaSymmetry \"False\"",
+                "     .StoreTDResultsInCache  \"False\"",
+                "     .RunDiscretizerOnly \"False\"",
+                "     .FullDeembedding \"False\"",
+                "     .SuperimposePLWExcitation \"False\"",
+                "     .UseSensitivityAnalysis \"False\"",
+                "End With"
+            ]
+        }
+    ]
+}

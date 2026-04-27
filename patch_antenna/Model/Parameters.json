@@ -1,0 +1,80 @@
+{
+    "parameters": [
+        {
+            "expr": "60",
+            "name": "sl",
+            "value": "60"
+        },
+        {
+            "expr": "76",
+            "name": "sw",
+            "value": "76"
+        },
+        {
+            "expr": "0.7",
+            "name": "sh",
+            "value": "0.7"
+        },
+        {
+            "expr": "0.035",
+            "name": "mt",
+            "value": "0.035"
+        },
+        {
+            "expr": "29.21",
+            "name": "pl",
+            "value": "29.21"
+        },
+        {
+            "expr": "38.1",
+            "name": "pw",
+            "value": "38.1"
+        },
+        {
+            "expr": "(sl-pl)/2",
+            "name": "ml",
+            "value": "15.395"
+        },
+        {
+            "expr": "0.91",
+            "name": "mw",
+            "value": "0.91"
+        },
+        {
+            "expr": "4.4",
+            "name": "Epsilon_r",
+            "value": "4.4"
+        },
+        {
+            "expr": "1",
+            "name": "SubstrateHeight",
+            "value": "1"
+        },
+        {
+            "expr": "0.86",
+            "name": "TraceWidth",
+            "value": "0.86"
+        },
+        {
+            "expr": "0",
+            "name": "TraceThickness",
+            "value": "0"
+        },
+        {
+            "expr": "0",
+            "name": "GroundThickness",
+            "value": "0"
+        },
+        {
+            "expr": "7.44",
+            "name": "SubstrateWidth",
+            "value": "7.44"
+        },
+        {
+            "expr": "13",
+            "name": "INL",
+            "value": "13"
+        }
+    ],
+    "version": 1
+}
